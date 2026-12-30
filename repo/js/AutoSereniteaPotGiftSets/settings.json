@@ -1,0 +1,20 @@
+[
+  {
+    "name": "useSpeedBottle",
+    "type": "checkbox",
+    "label": "使用仙速瓶加速（有足够仙速瓶时立即完成并领取；不会购买）",
+    "default": true
+  },
+  {
+    "name": "autoNextSet",
+    "type": "checkbox",
+    "label": "自动检查未集齐套装（先室外后室内）；连续2天全空则进入42天省时模式，期间每日只收家具",
+    "default": true
+  },
+  {
+    "name": "lastSetTitle",
+    "type": "input-text",
+    "label": "上次处理的套装名（自动写入，用于加速下次扫描，可留空）",
+    "default": ""
+  }
+]

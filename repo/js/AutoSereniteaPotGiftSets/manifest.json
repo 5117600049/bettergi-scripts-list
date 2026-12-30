@@ -1,0 +1,17 @@
+{
+  "manifest_version": 1,
+  "name": "尘歌壶好感套装家具自动制作",
+  "version": "1.0.0",
+  "description": "每日进入尘歌壶收取并制作好感（赠礼）套装家具：优先室外、后室内；连续2天室外室内均无待制作套装后进入42天省时模式。不购买仙速瓶、不删除任何物品。",
+  "authors": [
+    {
+      "name": "柒叶子",
+      "links": "https://github.com/5117600049"
+    }
+  ],
+  "settings_ui": "settings.json",
+  "main": "main.js",
+  "saved_files": [
+    "local.json"
+  ]
+}
